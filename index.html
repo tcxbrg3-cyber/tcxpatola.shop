@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TCX Patola — Double Ikat Patola</title>
+<meta name="claude:search" content="A boutique website for TCX Patola, showing patola outfits for women in rich colours. Visitors browse the collection, read about double ikat heritage and enquire on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fbe4ea;--ink:#3a0a22;--wine:#6d0f35;--gold:#b98a2e;--card:#fff5f7}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#22050f;--ink:#fbe4ea;--card:#340a1a;--gold:#e0b45a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#22050f;--ink:#fbe4ea;--card:#340a1a;--gold:#e0b45a;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,sans-serif}
+h1,h2,h3,.logo{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:18px 6vw}
+nav a{text-decoration:none;margin-left:18px}
+.logo{font-size:1.5rem}
+.weave{background-color:var(--c,#e88ca8);background-image:repeating-linear-gradient(45deg,transparent 0 14px,#f6c65b99 14px 18px,transparent 18px 30px),repeating-linear-gradient(-45deg,transparent 0 14px,#ffffff66 14px 17px,transparent 17px 30px);background-size:85px 85px}
+.hero{min-height:80vh;display:grid;place-items:center;text-align:center;padding:40px 6vw;animation:drift 14s linear infinite}
+@keyframes drift{to{background-position:85px 85px}}
+.hero div{background:var(--wine);color:#fbe4ea;padding:clamp(32px,7vw,80px);outline:2px solid #e0b45a;outline-offset:8px;max-width:760px}
+h1{font-size:clamp(2.6rem,8vw,5.5rem)}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:24px}
+.btn{display:inline-block;margin-top:24px;padding:12px 30px;border:1px solid var(--gold);text-decoration:none;transition:.3s}
+.btn:hover,.btn:focus-visible{background:var(--gold);color:#22050f}
+section{padding:80px 6vw;max-width:1200px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+article{background:var(--card)}
+.photo{aspect-ratio:3/4;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+article div+div{padding:18px}
+article a{color:var(--gold);font-weight:500}
+.story{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px}
+footer{background:var(--wine);color:#fbe4ea;padding:60px 6vw;text-align:center}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}html{scroll-behavior:auto}}
+.hero{position:relative;min-height:0;display:block;padding:0;animation:none;overflow:hidden;background:var(--wine)}
+.hero img{display:block;width:100%;max-width:900px;margin:auto;animation:zoom 12s ease-in-out infinite alternate}
+.hero div{position:relative;margin:-60px auto 40px;width:88%;padding:32px;text-align:center}
+@keyframes zoom{to{transform:scale(1.07)}}
+nav{background:var(--wine);color:#fbe4ea;border-bottom:2px solid #e0b45a}
+body{background-image:radial-gradient(#b98a2e33 1.5px,transparent 2px);background-size:26px 26px}
+article{border:1px solid var(--gold);padding:8px;transition:transform .5s,box-shadow .5s}
+article:hover{transform:translateY(-8px);box-shadow:0 20px 40px #6d0f3555}
+.photo img{transition:transform 1s}article:hover img{transform:scale(1.08)}
+article p{font:600 1.4rem "Bodoni Moda",serif}
+.duo{width:100%;align-self:start;outline:1px solid var(--gold);outline-offset:8px}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none}article,.photo img{transition:none}}
+.contact{list-style:none;padding:0;font-size:1.2rem;overflow-wrap:anywhere}.contact li{margin-top:10px}footer .btn{margin-inline:6px}
+body{--ink:#fbe9d0;--card:#3b0a20;--gold:#e8bd62;color:var(--ink);background-color:#2a0516;background-image:repeating-linear-gradient(45deg,transparent 0 38px,#e8bd621f 38px 39px),repeating-linear-gradient(-45deg,transparent 0 38px,#e8bd621f 38px 39px),radial-gradient(ellipse at top,#8a1247,#4a0a2b 45%,#1c030f);background-size:auto,auto,100% 100%;background-attachment:fixed}
+h2{color:var(--gold)}
+</style>
+</head>
+<body>
+<nav><span class="logo">TCX Patola</span><span><a href="#collection">Collection</a><a href="#heritage">Heritage</a><a href="#contact">Contact</a></span></nav>
+<header class="hero"><img src="img/hero.jpg" alt="Three women in blue, baby pink and orange patola sarees"><div><h1>Royalty, woven in colour</h1><p>Navratna patola sarees for your most treasured occasions.</p><a class="btn" href="#collection">View the collection</a></div></header>
+<section id="collection"><h2>The collection</h2><div class="grid" id="grid"></div></section>
+<section id="heritage" class="story">
+<div><h2>The patola heritage</h2><p>Patola is the celebrated silk weave of Patan, Gujarat. Tradition holds that King Kumarpal brought patola weavers to Patan in the 12th century, and families such as the Salvis have carried the craft across generations. Patan Patola received a Geographical Indication tag in 2013.</p></div>
+<img class="duo" src="img/duo.jpg" alt="Baby pink and blue patola sarees, front and back"><div><h2>What double ikat means</h2><p>Both the warp and the weft threads are tied and dyed before weaving. The pattern appears only when the two meet exactly on the loom, so both faces show the design. A single genuine sari can take months to make.</p></div>
+</section>
+<footer id="contact"><h2>Contact us</h2><ul class="contact">
+<li><b>Name:</b> Bhargav Vegda</li>
+<li><b>Mobile:</b> <a href="tel:+916354394368">+91 63543 94368</a></li>
+<li><b>Email:</b> <a href="mailto:vegdabhargav7@gmail.com">vegdabhargav7@gmail.com</a></li>
+<li><b>Address:</b> Ganpati Fatsar, Wadhwan, Surendranagar 363030</li>
+</ul><a class="btn" href="https://wa.me/916354394368" target="_blank" rel="noopener">Chat on WhatsApp</a> <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ganpati+Fatsar%2C+Wadhwan%2C+Surendranagar+363030" target="_blank" rel="noopener">Open location in Google Maps</a></footer>
+<script>
+// Add your photo in "img" and your real price in "price"
+const items=[
+["Baby Pink Navratna","pink","1,20,000"],
+["Orange Navratna","orange","1,05,000"],
+["Royal Blue Navratna","blue","1,10,000"],
+["Emerald Green Navratna","green","1,15,000"],
+["Rani Magenta Navratna","magenta","1,20,000"]].map(a=>({name:a[0],img:"img/"+a[1]+".jpg",price:"₹"+a[2]}));
+document.getElementById("grid").innerHTML=items.map(p=>`<article><div class="photo weave" style="--c:${p.c}">${p.img?`<img src="${p.img}" alt="${p.name}">`:""}</div><div><h3>${p.name}</h3><p>${p.price}</p><a target="_blank" rel="noopener" href="https://wa.me/916354394368?text=${encodeURIComponent("I am interested in "+p.name)}">Enquire on WhatsApp</a></div></article>`).join("");
+</script>
+</body>
+</html>
